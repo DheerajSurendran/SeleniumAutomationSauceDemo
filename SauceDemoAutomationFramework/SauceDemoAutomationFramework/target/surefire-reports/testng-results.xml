@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-08T14:19:36 IST" name="Surefire suite" finished-at="2026-06-08T14:21:53 IST" duration-ms="136778">
+    <groups>
+    </groups>
+    <test started-at="2026-06-08T14:19:36 IST" name="Surefire test" finished-at="2026-06-08T14:21:53 IST" duration-ms="136778">
+      <class name="tests.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@4b5d6a01]" started-at="2026-06-08T14:20:59 IST" name="setup" finished-at="2026-06-08T14:21:01 IST" duration-ms="2230" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="loginTest()[pri:0, instance:tests.LoginTest@4b5d6a01]" started-at="2026-06-08T14:21:01 IST" name="loginTest" finished-at="2026-06-08T14:21:11 IST" duration-ms="9587" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@4b5d6a01]" started-at="2026-06-08T14:21:11 IST" name="tearDown" finished-at="2026-06-08T14:21:21 IST" duration-ms="10346" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.LoginTest -->
+      <class name="tests.CartTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.CartTest@3d680b5a]" started-at="2026-06-08T14:19:36 IST" name="setup" finished-at="2026-06-08T14:19:40 IST" duration-ms="3199" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="addProductToCart()[pri:0, instance:tests.CartTest@3d680b5a]" started-at="2026-06-08T14:19:40 IST" name="addProductToCart" finished-at="2026-06-08T14:20:49 IST" duration-ms="69054" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProductToCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CartTest@3d680b5a]" started-at="2026-06-08T14:20:49 IST" name="tearDown" finished-at="2026-06-08T14:20:59 IST" duration-ms="10429" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.CartTest -->
+      <class name="tests.ProductTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ProductTest@4a22f9e2]" started-at="2026-06-08T14:21:21 IST" name="setup" finished-at="2026-06-08T14:21:23 IST" duration-ms="1770" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyProducts()[pri:0, instance:tests.ProductTest@4a22f9e2]" started-at="2026-06-08T14:21:23 IST" name="verifyProducts" finished-at="2026-06-08T14:21:43 IST" duration-ms="19700" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProducts -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProductTest@4a22f9e2]" started-at="2026-06-08T14:21:43 IST" name="tearDown" finished-at="2026-06-08T14:21:53 IST" duration-ms="10386" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.ProductTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

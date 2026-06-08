@@ -1,0 +1,7 @@
+base\BasePage.class
+pages\InventoryPage.class
+base\DriverFactory.class
+pages\CheckoutCompletePage.class
+pages\LoginPage.class
+pages\CartPage.class
+pages\CheckoutPage.class
